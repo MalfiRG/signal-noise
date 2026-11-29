@@ -25,7 +25,7 @@ const AboutSection = () => {
           <LetterReveal tag="span" text="$ " className="pmt" delayPerLetter={40} startDelay={0} skipAnimation={animationsDisabled} />
           <LetterReveal tag="span" text="cat " delayPerLetter={40} startDelay={80} skipAnimation={animationsDisabled} />
           <LetterReveal tag="span" text="~/profile.txt" className="file" delayPerLetter={40} startDelay={240} skipAnimation={animationsDisabled} />
-          <LetterReveal tag="span" text="— 1.2k // utf-8" className="meta" delayPerLetter={40} startDelay={760} skipAnimation={animationsDisabled} />
+          <LetterReveal tag="span" text="- 1.2k // utf-8" className="meta" delayPerLetter={40} startDelay={760} skipAnimation={animationsDisabled} />
         </p>
 
         {introText.bio.map((paragraph, i) => (
@@ -66,7 +66,7 @@ const AboutSection = () => {
           <LetterReveal tag="span" text="$ " className="pmt" delayPerLetter={40} startDelay={0} skipAnimation={animationsDisabled} />
           <LetterReveal tag="span" text="ls " delayPerLetter={40} startDelay={80} skipAnimation={animationsDisabled} />
           <LetterReveal tag="span" text="~/toolkit/" className="file" delayPerLetter={40} startDelay={200} skipAnimation={animationsDisabled} />
-          <LetterReveal tag="span" text="— versioned" className="meta" delayPerLetter={40} startDelay={600} skipAnimation={animationsDisabled} />
+          <LetterReveal tag="span" text="- versioned" className="meta" delayPerLetter={40} startDelay={600} skipAnimation={animationsDisabled} />
         </p>
         <ToolBadges />
       </div>
