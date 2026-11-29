@@ -11,6 +11,7 @@ import { SpeedInsights } from "@vercel/speed-insights/react";
 import Navbar from "@/components/Navbar";
 import PageTransition from "@/components/PageTransition";
 import JsonLd from "@/components/JsonLd";
+import { JOB_TITLE, SITE_DESCRIPTION } from "@/lib/site";
 import Index from "./pages/Index";
 import { useScrollRestoration } from "@/hooks/useScrollRestoration";
 
@@ -56,8 +57,7 @@ export const AppContent = () => {
               "@type": "WebSite",
               name: "PIOTR_TARACH | SIGNAL_NOISE",
               url: "https://piotrtarach.dev",
-              description:
-                "Personal technical blog and portfolio by Piotr Tarach",
+              description: SITE_DESCRIPTION,
               author: { "@id": "https://piotrtarach.dev/#person" },
             },
             {
@@ -65,7 +65,7 @@ export const AppContent = () => {
               "@id": "https://piotrtarach.dev/#person",
               name: "Piotr Tarach",
               url: "https://piotrtarach.dev",
-              jobTitle: "QA Engineer",
+              jobTitle: JOB_TITLE,
               sameAs: [
                 "https://github.com/MalfiRG",
                 "https://www.linkedin.com/in/piotrtarach/",

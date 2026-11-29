@@ -1,9 +1,8 @@
 import { Helmet } from "react-helmet-async";
+import { SITE_DESCRIPTION } from "@/lib/site";
 
 const SITE_URL = "https://piotrtarach.dev";
 const SITE_NAME = "PIOTR_TARACH | SIGNAL_NOISE";
-const DEFAULT_DESCRIPTION =
-  "Personal technical blog and portfolio by Piotr Tarach";
 
 interface SeoProps {
   title?: string;
@@ -16,7 +15,7 @@ interface SeoProps {
 
 export default function Seo({
   title,
-  description = DEFAULT_DESCRIPTION,
+  description = SITE_DESCRIPTION,
   path = "/",
   type = "website",
   publishedTime,

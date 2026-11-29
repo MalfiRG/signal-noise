@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-Personal technical blog by **Piotr Tarach**, QA engineer based in Prague. Single visual identity: **Night City** (cyberpunk-gold). React + TypeScript SPA on Vercel.
+Personal technical blog by **Piotr Tarach**, who builds test automation infrastructure (frameworks, CI/CD pipelines, test environments), based in Prague. Single visual identity: **Night City** (cyberpunk-gold). React + TypeScript SPA on Vercel.
 
 **Repo:** `https://github.com/MalfiRG/signal-noise.git` | **Hosting:** Vercel (auto from `main`). | **Live:** https://piotrtarach.dev
 

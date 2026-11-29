@@ -1,6 +1,6 @@
 # SIGNAL_NOISE
 
-Personal technical blog and portfolio for **Piotr Tarach**, QA engineer based in Prague. React SPA with cyberpunk-gold (Night City) visual identity. Reading-mode toggle for blog posts.
+Personal technical blog and portfolio for **Piotr Tarach**, who builds test automation infrastructure (frameworks, CI/CD pipelines, test environments), based in Prague. React SPA with cyberpunk-gold (Night City) visual identity. Reading-mode toggle for blog posts.
 
 **Live:** <https://piotrtarach.dev>
 **Repo:** <https://github.com/MalfiRG/signal-noise>

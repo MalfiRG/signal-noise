@@ -18,8 +18,8 @@ async function generate() {
   const lines = [
     "# PIOTR_TARACH | SIGNAL_NOISE",
     "",
-    "> Personal technical blog and portfolio by Piotr Tarach, QA Engineer based in Prague.",
-    "> Topics: AI workflows, test automation, DevOps, Claude Code, Playwright, Python.",
+    "> Portfolio and technical blog by Piotr Tarach, who builds test automation infrastructure (frameworks, CI/CD pipelines, test environments) and writes about testing, DevOps and AI agent tooling. Based in Prague.",
+    "> Topics: test automation, CI/CD, DevOps, Python, Playwright, AI agent tooling.",
     "",
     `- Homepage: ${SITE_URL}/`,
     `- Projects: ${SITE_URL}/projects`,

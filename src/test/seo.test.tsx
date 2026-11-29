@@ -3,6 +3,7 @@ import { render } from "@testing-library/react";
 import { HelmetProvider } from "react-helmet-async";
 import Seo from "@/components/Seo";
 import JsonLd from "@/components/JsonLd";
+import { SITE_DESCRIPTION, JOB_TITLE } from "@/lib/site";
 
 function renderWithHelmet(ui: React.ReactElement) {
   return render(<HelmetProvider>{ui}</HelmetProvider>);
@@ -33,6 +34,19 @@ describe("Seo", () => {
     );
     const ogType = document.querySelector('meta[property="og:type"]');
     expect(ogType?.getAttribute("content")).toBe("article");
+  });
+
+  it("pins the site description and job title", () => {
+    expect(SITE_DESCRIPTION).toBe(
+      "Piotr Tarach builds test automation infrastructure: frameworks, CI/CD pipelines and test environments. Portfolio and technical blog on testing, DevOps and AI agent tooling."
+    );
+    expect(JOB_TITLE).toBe("Test Automation Engineer");
+  });
+
+  it("falls back to the site description when none is given", () => {
+    renderWithHelmet(<Seo />);
+    const meta = document.querySelector('meta[name="description"]');
+    expect(meta?.getAttribute("content")).toBe(SITE_DESCRIPTION);
   });
 });
 
