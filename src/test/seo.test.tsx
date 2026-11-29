@@ -3,6 +3,8 @@ import { render } from "@testing-library/react";
 import { HelmetProvider } from "react-helmet-async";
 import Seo from "@/components/Seo";
 import JsonLd from "@/components/JsonLd";
+import { readFileSync } from "node:fs";
+import { resolve } from "node:path";
 import { SITE_DESCRIPTION, JOB_TITLE } from "@/lib/site";
 
 function renderWithHelmet(ui: React.ReactElement) {
@@ -41,6 +43,13 @@ describe("Seo", () => {
       "Piotr Tarach builds test automation infrastructure: frameworks, CI/CD pipelines and test environments. Portfolio and technical blog on testing, DevOps and AI agent tooling."
     );
     expect(JOB_TITLE).toBe("Test Automation Engineer");
+  });
+
+  it("web manifest carries the same site description", () => {
+    const manifest = JSON.parse(
+      readFileSync(resolve(__dirname, "../../public/manifest.webmanifest"), "utf-8")
+    ) as { description?: string };
+    expect(manifest.description).toBe(SITE_DESCRIPTION);
   });
 
   it("falls back to the site description when none is given", () => {

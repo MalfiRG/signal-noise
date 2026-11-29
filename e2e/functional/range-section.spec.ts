@@ -32,6 +32,17 @@ test.describe("Range section", () => {
     await expectPanelsSettled(page);
   });
 
+  test("shows four settled panels on a phone", async ({ page }) => {
+    await page.setViewportSize({ width: 375, height: 667 });
+    await openSettledHome(page);
+    for (const id of AREAS) {
+      const panel = page.getByTestId(`range-panel-${id}`);
+      await panel.scrollIntoViewIfNeeded();
+      await expect(panel).toBeInViewport();
+      await expect(panel.locator("..")).toHaveCSS("opacity", "1");
+    }
+  });
+
   test("has an h2 followed by four h3 labels", async ({ page }) => {
     await openSettledHome(page);
     const section = page.getByTestId("range-section");

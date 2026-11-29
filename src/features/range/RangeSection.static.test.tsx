@@ -4,7 +4,10 @@ import { MemoryRouter } from "react-router-dom";
 
 vi.mock("@/lib/motion", () => ({
   useMotionPolicy: vi.fn().mockReturnValue({ tier: "desktop", prefersReducedMotion: true, animationsDisabled: true }),
-  useItemVariant: vi.fn().mockReturnValue({}),
+  useItemVariant: vi.fn().mockReturnValue({
+    hidden: { opacity: 0, y: 20 },
+    visible: { opacity: 1, y: 0 },
+  }),
 }));
 
 import RangeSection from "./RangeSection";

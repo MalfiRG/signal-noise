@@ -1,7 +1,7 @@
 {
   "name": "PIOTR_TARACH | SIGNAL_NOISE",
   "short_name": "PIOTR_TARACH",
-  "description": "Personal technical blog and portfolio by Piotr Tarach",
+  "description": "Piotr Tarach builds test automation infrastructure: frameworks, CI/CD pipelines and test environments. Portfolio and technical blog on testing, DevOps and AI agent tooling.",
   "start_url": "/",
   "display": "standalone",
   "theme_color": "#0b0d12",

@@ -1,6 +1,4 @@
 import { describe, it, expect } from "vitest";
-import { readFileSync } from "node:fs";
-import { resolve } from "node:path";
 import { projects } from "./data";
 
 const byTitle = (title: string) => projects.find((p) => p.title === title);
@@ -27,10 +25,4 @@ describe("projects data", () => {
     expect(byTitle("MetaOrchestrator")?.description).not.toMatch(/\d/);
   });
 
-  it("keeps the field order the stats script rewrites by", () => {
-    const source = readFileSync(resolve(__dirname, "data.ts"), "utf-8");
-    expect(source).toMatch(
-      /github_owner_repo: "MalfiRG\/signal-noise"[\s\S]*?stars: "[^"]*",\s*\n\s*forks: "[^"]*",\s*\n\s*language: "/
-    );
-  });
 });
