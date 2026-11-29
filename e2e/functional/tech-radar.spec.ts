@@ -22,8 +22,8 @@ test.describe("Tech Radar - layout and content", () => {
 
     const expected = [
       "Test Automation & QA",
-      "AI & Agentic Systems",
       "DevOps & Infrastructure",
+      "AI & Agentic Systems",
       "Languages",
       "Web & API",
       "Methodology",
