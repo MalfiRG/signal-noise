@@ -170,12 +170,26 @@ test.describe("Copy content", () => {
     await expect(h1).toContainText("PROVE IT");
   });
 
-  test("hero subtitle contains 'Research. Execute. Certify.'", async ({ page }) => {
+  test("hero subtitle states the identity sentence and the motto", async ({ page }) => {
     await page.goto("/");
 
-    await expect(page.getByText("Every bug is a hypothesis")).toBeVisible({ timeout: 5000 });
-    await expect(page.getByText("Research. Execute. Certify.")).toBeVisible({ timeout: 5000 });
+    const hero = page.locator("section.min-h-screen");
+    await expect(hero.getByText("I build test automation infrastructure")).toBeVisible({ timeout: 5000 });
+    await expect(hero.getByText("Research. Execute. Certify.")).toBeVisible({ timeout: 5000 });
   });
+
+  for (const vp of [
+    { width: 375, height: 667 },
+    { width: 1280, height: 800 },
+  ]) {
+    test(`hero CTAs stay on the first screen at ${vp.width}px`, async ({ page }) => {
+      await page.setViewportSize(vp);
+      await page.goto("/");
+      await expect(page.locator("[data-testid='hero-phase3']")).toBeVisible();
+      await expect(page.getByRole("link", { name: "VIEW PROJECTS" })).toBeInViewport({ ratio: 1 });
+      await expect(page.getByRole("link", { name: "READ BLOG" })).toBeInViewport({ ratio: 1 });
+    });
+  }
 
   test("about section bio contains 'research, execute, certify'", async ({ page }) => {
     await page.goto("/");

@@ -93,9 +93,12 @@ const HeroSignalNoise = ({
           animate={phase >= 3 ? "visible" : "hidden"}
         >
           <motion.div variants={heroItem}>
-            <p className="text-foreground/80 text-lg mt-10 mb-8 leading-relaxed">
-              Every bug is a hypothesis waiting to be tested.<br />
-              Research. Execute. Certify.
+            <p className="text-foreground/80 text-base md:text-lg mt-6 mb-6 md:mt-10 md:mb-8 leading-relaxed">
+              I build test automation infrastructure:<br />
+              frameworks, pipelines, and the environments they run in.
+              <span className="block mt-2 text-sm tracking-[0.2em] text-muted-foreground">
+                Research. Execute. Certify.
+              </span>
             </p>
           </motion.div>
 
