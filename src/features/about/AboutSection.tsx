@@ -4,14 +4,12 @@ import ToolBadges from "./ToolBadges";
 import { introText, socialLinks } from "./data";
 import { useItemVariant, useMotionPolicy } from "@/lib/motion";
 import LetterReveal from "@/components/LetterReveal";
+import { PANEL_CLASS } from "@/lib/panel";
 
 const desktopStagger = {
   hidden: {},
   visible: { transition: { staggerChildren: 0.5, delayChildren: 0.3 } },
 };
-
-const PANEL_CLASS =
-  "border border-border bg-card/50 p-6 hover:border-primary/50 hover:-translate-y-1 hover:shadow-lg hover:shadow-primary/15 transition-all duration-200 group neon-border-trace";
 
 const AboutSection = () => {
   const { animationsDisabled } = useMotionPolicy();

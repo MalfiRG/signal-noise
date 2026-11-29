@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef } from "react";
 import { motion } from "framer-motion";
 import AboutSection from "@/features/about/AboutSection";
+import RangeSection from "@/features/range/RangeSection";
 import HeroSignalNoise from "@/features/hero-signal-noise/HeroSignalNoise";
 import HeroChrome from "@/features/hero-signal-noise/HeroChrome";
 import Seo from "@/components/Seo";
@@ -187,6 +188,7 @@ const Index = () => {
       </section>
 
       <div className="relative z-20">
+        <RangeSection />
         <AboutSection />
       </div>
     </>

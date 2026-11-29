@@ -2,6 +2,7 @@ import { describe, it, expect } from "vitest";
 import { introText, toolCategories } from "@/features/about/data";
 import { categories, tiers } from "@/features/skills/data";
 import { projects } from "@/features/projects/data";
+import { rangeAreas, rangeHeader } from "@/features/range/data";
 
 function collectStrings(value: unknown): string[] {
   if (typeof value === "string") return [value];
@@ -16,6 +17,7 @@ const SOURCES: Record<string, unknown> = {
   about: { introText, toolCategories },
   skills: { categories, tiers },
   projects,
+  range: { rangeHeader, rangeAreas },
 };
 
 describe.each(Object.entries(SOURCES))("copy guard: %s", (_name, source) => {
