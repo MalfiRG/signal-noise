@@ -20,12 +20,36 @@ describe("AboutSection", () => {
     expect(getByText("AI & Tooling")).toBeTruthy();
   });
 
-  it("renders versioned badges (Pytest v8.x example)", () => {
+  it("renders versioned badges (Python 3.13 example)", () => {
     const { container } = render(<AboutSection />);
     const badges = Array.from(container.querySelectorAll(".badge"));
-    const pytest = badges.find((b) => b.textContent?.includes("Pytest"));
-    expect(pytest).toBeTruthy();
-    expect(pytest?.querySelector(".ver")?.textContent).toBe("v8.x");
+    const python = badges.find((b) => b.textContent?.includes("Python"));
+    expect(python?.querySelector(".ver")?.textContent).toBe("3.13");
+  });
+
+  it("toolkit carries the current stack", () => {
+    const { container } = render(<AboutSection />);
+    const names = Array.from(container.querySelectorAll(".badge")).map((b) => b.textContent?.trim());
+    for (const name of ["gRPC", "Argo CD", "Terraform", "OpenShift", "Kubernetes", "VMware vSphere"]) {
+      expect(names).toContain(name);
+    }
+    expect(names).not.toContain("Vmware vSphere");
+  });
+
+  it("bio leads with test automation infrastructure", () => {
+    const { container } = render(<AboutSection />);
+    const paragraphs = Array.from(container.querySelectorAll(".cat-block p:not(.cat-head)")).slice(0, 3);
+    expect(paragraphs).toHaveLength(3);
+    expect(paragraphs[0]?.textContent).toMatch(/^I build test automation infrastructure:/);
+    expect(paragraphs[0]?.textContent).toContain("research, execute, certify");
+    expect(paragraphs[1]?.textContent).toContain("50-70% per cycle");
+    expect(container.textContent).not.toContain("AI builder");
+  });
+
+  it("cat-head meta labels use hyphen-minus", () => {
+    const { getByLabelText } = render(<AboutSection />);
+    expect(getByLabelText("- 1.2k // utf-8")).toBeTruthy();
+    expect(getByLabelText("- versioned")).toBeTruthy();
   });
 
   it("renders unversioned badges without a .ver span (JIRA example)", () => {

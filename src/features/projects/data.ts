@@ -19,10 +19,10 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    title: "MetaOrchestrator",
+    title: "PowerShell Testing Framework",
     description:
-      "The fully agentic workspace. A multi-project monorepo with a routing layer (60+ patterns, 97%+ regression-tested accuracy), a semantic knowledge graph (~180K indexed drawers, ~12K knowledge triples), and a multi-agent orchestration stack - adversarial review loops, parallel team dispatch, pattern-graduation from repeated defects into architectural rules. ~30 orchestration skills, ~20 behavioral rules, and a session state machine (checkpoints, handoffs, pre-compaction hooks) keep coherence across context boundaries.",
-    tech_stack: ["Python", "Claude Code", "MCP", "pytest", "YAML", "Bash"],
+      "Pester-based regression suite with bootstrap scripts that stand up the test environment from zero. Cut manual regression time by 50-70% per cycle in steady-state use. Built from scratch - environment provisioning, test orchestration, and reporting all in PowerShell.",
+    tech_stack: ["PowerShell", "Pester", "VMware", "CI/CD"],
     stars: "0",
     forks: "0",
     private: true,
@@ -43,10 +43,10 @@ export const projects: Project[] = [
     private: true,
   },
   {
-    title: "PowerShell Testing Framework",
+    title: "MetaOrchestrator",
     description:
-      "Pester-based regression suite with bootstrap scripts that stand up the test environment from zero. Cut the manual regression cycle by ~50% in steady-state use. Built from scratch - environment provisioning, test orchestration, and reporting all in PowerShell.",
-    tech_stack: ["PowerShell", "Pester", "VMware", "CI/CD"],
+      "The fully agentic workspace. A multi-project monorepo with a routing layer covered by its own regression suite, a semantic knowledge graph over every past session, and a multi-agent orchestration stack - adversarial review loops, parallel team dispatch, pattern-graduation from repeated defects into architectural rules. Orchestration skills, behavioral rules, and a session state machine (checkpoints, handoffs, pre-compaction hooks) keep coherence across context boundaries.",
+    tech_stack: ["Python", "Claude Code", "MCP", "pytest", "YAML", "Bash"],
     stars: "0",
     forks: "0",
     private: true,

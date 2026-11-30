@@ -77,6 +77,7 @@ src/
 │   │   └── ...
 │   ├── how-i-do-it/                        # QA methodology pages
 │   ├── projects/                           # Project cards
+│   ├── range/                              # Home page range section (four evidenced areas)
 │   └── skills/                             # Tech Radar competency map (tier-colored pills)
 ├── hooks/
 │   ├── useMarkdownContent.ts               # Dynamic markdown loading via contentMap
@@ -85,6 +86,8 @@ src/
 │   └── use-toast.ts                        # Toast hook
 ├── lib/
 │   ├── motion.ts                           # Motion variants + useHeroStaggerVariant + useItemVariant
+│   ├── panel.ts                            # PANEL_CLASS shared by the home page panels
+│   ├── site.ts                             # SITE_DESCRIPTION + JOB_TITLE (meta, JSON-LD)
 │   └── utils.ts                            # cn() helper (clsx + tailwind-merge)
 └── pages/                                 # Thin route wrappers + markdown content
     ├── Index.tsx                           # Home page

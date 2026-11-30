@@ -40,6 +40,14 @@ describe("HeroSignalNoise", () => {
     expect(getByText("READ BLOG")).toBeTruthy();
   });
 
+  it("sub-line states the identity sentence and keeps the motto", () => {
+    const { getByText, queryByText } = render(<Wrapper phase={3} />);
+    expect(getByText(/I build test automation infrastructure:/)).toBeTruthy();
+    expect(getByText(/frameworks, pipelines, and the environments they run in\./)).toBeTruthy();
+    expect(getByText("Research. Execute. Certify.")).toBeTruthy();
+    expect(queryByText(/Every bug is a hypothesis/)).toBeNull();
+  });
+
   it("renders the terminal line at phase >= 1 (placeholder at phase 0)", () => {
     const { container, rerender } = render(<Wrapper phase={0} />);
     expect(container.textContent?.replace(/ /g, " ")).toContain("INITIALIZING SYSTEM");

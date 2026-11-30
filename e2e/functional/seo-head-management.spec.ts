@@ -83,5 +83,11 @@ test.describe("SEO head management", () => {
     const types = jsonLd["@graph"].map((item: { "@type": string }) => item["@type"]);
     expect(types).toContain("WebSite");
     expect(types).toContain("Person");
+
+    const graph = jsonLd["@graph"] as Array<Record<string, string>>;
+    const website = graph.find((item) => item["@type"] === "WebSite");
+    const person = graph.find((item) => item["@type"] === "Person");
+    expect(website?.description).toContain("builds test automation infrastructure");
+    expect(person?.jobTitle).toBe("Test Automation Engineer");
   });
 });

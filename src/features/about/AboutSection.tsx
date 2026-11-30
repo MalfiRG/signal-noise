@@ -4,14 +4,12 @@ import ToolBadges from "./ToolBadges";
 import { introText, socialLinks } from "./data";
 import { useItemVariant, useMotionPolicy } from "@/lib/motion";
 import LetterReveal from "@/components/LetterReveal";
+import { PANEL_CLASS } from "@/lib/panel";
 
 const desktopStagger = {
   hidden: {},
   visible: { transition: { staggerChildren: 0.5, delayChildren: 0.3 } },
 };
-
-const PANEL_CLASS =
-  "border border-border bg-card/50 p-6 hover:border-primary/50 hover:-translate-y-1 hover:shadow-lg hover:shadow-primary/15 transition-all duration-200 group neon-border-trace";
 
 const AboutSection = () => {
   const { animationsDisabled } = useMotionPolicy();
@@ -25,7 +23,7 @@ const AboutSection = () => {
           <LetterReveal tag="span" text="$ " className="pmt" delayPerLetter={40} startDelay={0} skipAnimation={animationsDisabled} />
           <LetterReveal tag="span" text="cat " delayPerLetter={40} startDelay={80} skipAnimation={animationsDisabled} />
           <LetterReveal tag="span" text="~/profile.txt" className="file" delayPerLetter={40} startDelay={240} skipAnimation={animationsDisabled} />
-          <LetterReveal tag="span" text="— 1.2k // utf-8" className="meta" delayPerLetter={40} startDelay={760} skipAnimation={animationsDisabled} />
+          <LetterReveal tag="span" text="- 1.2k // utf-8" className="meta" delayPerLetter={40} startDelay={760} skipAnimation={animationsDisabled} />
         </p>
 
         {introText.bio.map((paragraph, i) => (
@@ -66,7 +64,7 @@ const AboutSection = () => {
           <LetterReveal tag="span" text="$ " className="pmt" delayPerLetter={40} startDelay={0} skipAnimation={animationsDisabled} />
           <LetterReveal tag="span" text="ls " delayPerLetter={40} startDelay={80} skipAnimation={animationsDisabled} />
           <LetterReveal tag="span" text="~/toolkit/" className="file" delayPerLetter={40} startDelay={200} skipAnimation={animationsDisabled} />
-          <LetterReveal tag="span" text="— versioned" className="meta" delayPerLetter={40} startDelay={600} skipAnimation={animationsDisabled} />
+          <LetterReveal tag="span" text="- versioned" className="meta" delayPerLetter={40} startDelay={600} skipAnimation={animationsDisabled} />
         </p>
         <ToolBadges />
       </div>
