@@ -34,7 +34,6 @@ When you encounter a pattern in this repo that looks wrong, redundant, or over-e
 4. **If a pattern looks load-bearing but isn't in §12, check `git log -p <file>` for the introducing commit.** Most have descriptive conventional-commit messages.
 5. **If still unclear, ASK before changing.** Reverting a deliberate fix in good faith has asymmetric cost — the original bug returns silently.
 
-This rule is the consumer side of the workspace-global policy `~/.claude/rules/docs-over-code-comments.md`.
 
 ---
 
